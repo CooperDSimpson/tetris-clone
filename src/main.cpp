@@ -3,16 +3,18 @@
 int main()
 {
     SetConfigFlags(FLAG_WINDOW_RESIZABLE | FLAG_MSAA_4X_HINT);
-    InitWindow(1280, 720, "Template");
+    InitWindow(1280, 720, "tetris");
     SetTargetFPS(240);
 
     rlImGuiSetup(true);
+
+    Color background_color = SKYBLUE;
 
     while (!WindowShouldClose())
     {
         float dt = GetFrameTime();
         BeginDrawing();
-        ClearBackground({ 24, 25, 30, 255 });
+        ClearBackground(background_color);
 
         rlImGuiBegin();
         rlImGuiEnd();
