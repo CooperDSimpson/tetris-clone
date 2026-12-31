@@ -1,0 +1,3 @@
+/home/user/programming/personal/cpp/tetris/build/CMakeFiles/tetris.dir
+/home/user/programming/personal/cpp/tetris/build/CMakeFiles/edit_cache.dir
+/home/user/programming/personal/cpp/tetris/build/CMakeFiles/rebuild_cache.dir

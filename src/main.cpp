@@ -1,41 +1,57 @@
 #include "project_meta.hpp"
-#include "grid.hpp"
+#include "Game.hpp"
+#include <cstdio>
+#include <raylib.h>
+#include "colors.hpp"
+#include <iostream>
+
+double lastUpdateTime = 0;
+
+bool EvenTriggered(double interval){
+    double currentTime = GetTime();
+    if(currentTime - lastUpdateTime >= interval){
+        lastUpdateTime = currentTime;
+        return true;
+    }
+    return false;
+}
 
 int main(){
-
-    const Color I_PIECE_CYAN    = { 0, 255, 255, 255 };
-    const Color J_PIECE_BLUE    = { 0, 0, 255, 255 };
-    const Color L_PIECE_ORANGE  = { 255, 165, 0, 255 };
-    const Color O_PIECE_YELLOW  = { 255, 255, 0, 255 };
-    const Color S_PIECE_GREEN   = { 0, 255, 0, 255 };
-    const Color T_PIECE_PURPLE  = { 128, 0, 128, 255 };
-    const Color Z_PIECE_RED     = { 255, 0, 0, 255 };
-    const Color BACKGROUND_BLACK = { 0, 0, 0, 255 };
-
-    Grid grid;
-    grid.Print();
-
-    SetConfigFlags(FLAG_MSAA_4X_HINT);
-    InitWindow(300, 600, "tetris");
+    InitWindow(500, 620, "raylib Tetris");
     SetTargetFPS(240);
 
-    rlImGuiSetup(true);
+    Font font = GetFontDefault();
 
-    while (!WindowShouldClose()){
-        float dt = GetFrameTime();
+    Game game = Game();
+
+    while(WindowShouldClose() == false){
+        game.HandleInput();
+        if(EvenTriggered(0.2)){
+            game.MoveBlockDown();
+        }
         BeginDrawing();
-        ClearBackground(BACKGROUND_BLACK);
+        ClearBackground(darkBlue);
+        DrawTextEx(font, "Score", {365, 15}, 38, 2, WHITE);
+        DrawRectangleRounded({320, 55, 170, 60}, 0.3, 6, lightBlue);
+        DrawTextEx(font, "Next", {370, 175}, 38, 2, WHITE);
 
-        grid.Draw();
+        char scoreText[10];
+        sprintf(scoreText, "%d", game.score);
+        Vector2 textSize = MeasureTextEx(font, scoreText, 38, 2);
 
-        rlImGuiBegin();
-        rlImGuiEnd();
 
+
+        DrawTextEx(font, scoreText, {320 + (170-textSize.x)/2, 65}, 38, 2, WHITE);
+        
+
+
+        DrawRectangleRounded({320, 215, 170, 180}, 0.3, 6, lightBlue);
+        if(game.gameOver){
+            DrawTextEx(font, "GAME OVER", {320, 450}, 38, 2, WHITE);
+        }
+        game.Draw();
         EndDrawing();
     }
 
-    rlImGuiShutdown();
     CloseWindow();
-
-    return 0;
 }

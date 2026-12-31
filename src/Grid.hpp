@@ -9,10 +9,15 @@ public:
     void Initialize();
     void Print();
     void Draw();
+    bool IsCellOutside(int row, int col);
+    bool IsCellEmpty(int row, int col);
+    int clearFullRows();
     int grid[20][10];
 
 private:
-    std::vector<Color> GetCellColors();
+    bool IsRowFull(int row);
+    void ClearRow(int row);
+    void MoveRowDown(int row, int numRows);
     int numRows;
     int numCols;
     int cellSize;

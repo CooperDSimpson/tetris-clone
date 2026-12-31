@@ -1,0 +1,80 @@
+[
+{
+  "directory": "/home/user/programming/personal/cpp/tetris/build",
+  "command": "/usr/bin/c++ -DGRAPHICS_API_OPENGL_33 -DIMGUI_API=\"\" -DPLATFORM_DESKTOP -DUSE_LIBTYPE_SHARED -I/home/user/programming/personal/cpp/tetris/src -I/usr/lib/imgui -I/usr/lib/imgui/misc/cpp -I/usr/lib/rlImGui -std=gnu++23 -o CMakeFiles/tetris.dir/src/Block.cpp.o -c /home/user/programming/personal/cpp/tetris/src/Block.cpp",
+  "file": "/home/user/programming/personal/cpp/tetris/src/Block.cpp",
+  "output": "CMakeFiles/tetris.dir/src/Block.cpp.o"
+},
+{
+  "directory": "/home/user/programming/personal/cpp/tetris/build",
+  "command": "/usr/bin/c++ -DGRAPHICS_API_OPENGL_33 -DIMGUI_API=\"\" -DPLATFORM_DESKTOP -DUSE_LIBTYPE_SHARED -I/home/user/programming/personal/cpp/tetris/src -I/usr/lib/imgui -I/usr/lib/imgui/misc/cpp -I/usr/lib/rlImGui -std=gnu++23 -o CMakeFiles/tetris.dir/src/Blocks.cpp.o -c /home/user/programming/personal/cpp/tetris/src/Blocks.cpp",
+  "file": "/home/user/programming/personal/cpp/tetris/src/Blocks.cpp",
+  "output": "CMakeFiles/tetris.dir/src/Blocks.cpp.o"
+},
+{
+  "directory": "/home/user/programming/personal/cpp/tetris/build",
+  "command": "/usr/bin/c++ -DGRAPHICS_API_OPENGL_33 -DIMGUI_API=\"\" -DPLATFORM_DESKTOP -DUSE_LIBTYPE_SHARED -I/home/user/programming/personal/cpp/tetris/src -I/usr/lib/imgui -I/usr/lib/imgui/misc/cpp -I/usr/lib/rlImGui -std=gnu++23 -o CMakeFiles/tetris.dir/src/Game.cpp.o -c /home/user/programming/personal/cpp/tetris/src/Game.cpp",
+  "file": "/home/user/programming/personal/cpp/tetris/src/Game.cpp",
+  "output": "CMakeFiles/tetris.dir/src/Game.cpp.o"
+},
+{
+  "directory": "/home/user/programming/personal/cpp/tetris/build",
+  "command": "/usr/bin/c++ -DGRAPHICS_API_OPENGL_33 -DIMGUI_API=\"\" -DPLATFORM_DESKTOP -DUSE_LIBTYPE_SHARED -I/home/user/programming/personal/cpp/tetris/src -I/usr/lib/imgui -I/usr/lib/imgui/misc/cpp -I/usr/lib/rlImGui -std=gnu++23 -o CMakeFiles/tetris.dir/src/Grid.cpp.o -c /home/user/programming/personal/cpp/tetris/src/Grid.cpp",
+  "file": "/home/user/programming/personal/cpp/tetris/src/Grid.cpp",
+  "output": "CMakeFiles/tetris.dir/src/Grid.cpp.o"
+},
+{
+  "directory": "/home/user/programming/personal/cpp/tetris/build",
+  "command": "/usr/bin/c++ -DGRAPHICS_API_OPENGL_33 -DIMGUI_API=\"\" -DPLATFORM_DESKTOP -DUSE_LIBTYPE_SHARED -I/home/user/programming/personal/cpp/tetris/src -I/usr/lib/imgui -I/usr/lib/imgui/misc/cpp -I/usr/lib/rlImGui -std=gnu++23 -o CMakeFiles/tetris.dir/src/Position.cpp.o -c /home/user/programming/personal/cpp/tetris/src/Position.cpp",
+  "file": "/home/user/programming/personal/cpp/tetris/src/Position.cpp",
+  "output": "CMakeFiles/tetris.dir/src/Position.cpp.o"
+},
+{
+  "directory": "/home/user/programming/personal/cpp/tetris/build",
+  "command": "/usr/bin/c++ -DGRAPHICS_API_OPENGL_33 -DIMGUI_API=\"\" -DPLATFORM_DESKTOP -DUSE_LIBTYPE_SHARED -I/home/user/programming/personal/cpp/tetris/src -I/usr/lib/imgui -I/usr/lib/imgui/misc/cpp -I/usr/lib/rlImGui -std=gnu++23 -o CMakeFiles/tetris.dir/src/colors.cpp.o -c /home/user/programming/personal/cpp/tetris/src/colors.cpp",
+  "file": "/home/user/programming/personal/cpp/tetris/src/colors.cpp",
+  "output": "CMakeFiles/tetris.dir/src/colors.cpp.o"
+},
+{
+  "directory": "/home/user/programming/personal/cpp/tetris/build",
+  "command": "/usr/bin/c++ -DGRAPHICS_API_OPENGL_33 -DIMGUI_API=\"\" -DPLATFORM_DESKTOP -DUSE_LIBTYPE_SHARED -I/home/user/programming/personal/cpp/tetris/src -I/usr/lib/imgui -I/usr/lib/imgui/misc/cpp -I/usr/lib/rlImGui -std=gnu++23 -o CMakeFiles/tetris.dir/src/main.cpp.o -c /home/user/programming/personal/cpp/tetris/src/main.cpp",
+  "file": "/home/user/programming/personal/cpp/tetris/src/main.cpp",
+  "output": "CMakeFiles/tetris.dir/src/main.cpp.o"
+},
+{
+  "directory": "/home/user/programming/personal/cpp/tetris/build",
+  "command": "/usr/bin/c++ -DGRAPHICS_API_OPENGL_33 -DIMGUI_API=\"\" -DPLATFORM_DESKTOP -DUSE_LIBTYPE_SHARED -I/home/user/programming/personal/cpp/tetris/src -I/usr/lib/imgui -I/usr/lib/imgui/misc/cpp -I/usr/lib/rlImGui -std=gnu++23 -o CMakeFiles/tetris.dir/usr/lib/imgui/imgui.cpp.o -c /usr/lib/imgui/imgui.cpp",
+  "file": "/usr/lib/imgui/imgui.cpp",
+  "output": "CMakeFiles/tetris.dir/usr/lib/imgui/imgui.cpp.o"
+},
+{
+  "directory": "/home/user/programming/personal/cpp/tetris/build",
+  "command": "/usr/bin/c++ -DGRAPHICS_API_OPENGL_33 -DIMGUI_API=\"\" -DPLATFORM_DESKTOP -DUSE_LIBTYPE_SHARED -I/home/user/programming/personal/cpp/tetris/src -I/usr/lib/imgui -I/usr/lib/imgui/misc/cpp -I/usr/lib/rlImGui -std=gnu++23 -o CMakeFiles/tetris.dir/usr/lib/imgui/imgui_draw.cpp.o -c /usr/lib/imgui/imgui_draw.cpp",
+  "file": "/usr/lib/imgui/imgui_draw.cpp",
+  "output": "CMakeFiles/tetris.dir/usr/lib/imgui/imgui_draw.cpp.o"
+},
+{
+  "directory": "/home/user/programming/personal/cpp/tetris/build",
+  "command": "/usr/bin/c++ -DGRAPHICS_API_OPENGL_33 -DIMGUI_API=\"\" -DPLATFORM_DESKTOP -DUSE_LIBTYPE_SHARED -I/home/user/programming/personal/cpp/tetris/src -I/usr/lib/imgui -I/usr/lib/imgui/misc/cpp -I/usr/lib/rlImGui -std=gnu++23 -o CMakeFiles/tetris.dir/usr/lib/imgui/imgui_widgets.cpp.o -c /usr/lib/imgui/imgui_widgets.cpp",
+  "file": "/usr/lib/imgui/imgui_widgets.cpp",
+  "output": "CMakeFiles/tetris.dir/usr/lib/imgui/imgui_widgets.cpp.o"
+},
+{
+  "directory": "/home/user/programming/personal/cpp/tetris/build",
+  "command": "/usr/bin/c++ -DGRAPHICS_API_OPENGL_33 -DIMGUI_API=\"\" -DPLATFORM_DESKTOP -DUSE_LIBTYPE_SHARED -I/home/user/programming/personal/cpp/tetris/src -I/usr/lib/imgui -I/usr/lib/imgui/misc/cpp -I/usr/lib/rlImGui -std=gnu++23 -o CMakeFiles/tetris.dir/usr/lib/imgui/imgui_tables.cpp.o -c /usr/lib/imgui/imgui_tables.cpp",
+  "file": "/usr/lib/imgui/imgui_tables.cpp",
+  "output": "CMakeFiles/tetris.dir/usr/lib/imgui/imgui_tables.cpp.o"
+},
+{
+  "directory": "/home/user/programming/personal/cpp/tetris/build",
+  "command": "/usr/bin/c++ -DGRAPHICS_API_OPENGL_33 -DIMGUI_API=\"\" -DPLATFORM_DESKTOP -DUSE_LIBTYPE_SHARED -I/home/user/programming/personal/cpp/tetris/src -I/usr/lib/imgui -I/usr/lib/imgui/misc/cpp -I/usr/lib/rlImGui -std=gnu++23 -o CMakeFiles/tetris.dir/usr/lib/imgui/misc/cpp/imgui_stdlib.cpp.o -c /usr/lib/imgui/misc/cpp/imgui_stdlib.cpp",
+  "file": "/usr/lib/imgui/misc/cpp/imgui_stdlib.cpp",
+  "output": "CMakeFiles/tetris.dir/usr/lib/imgui/misc/cpp/imgui_stdlib.cpp.o"
+},
+{
+  "directory": "/home/user/programming/personal/cpp/tetris/build",
+  "command": "/usr/bin/c++ -DGRAPHICS_API_OPENGL_33 -DIMGUI_API=\"\" -DPLATFORM_DESKTOP -DUSE_LIBTYPE_SHARED -I/home/user/programming/personal/cpp/tetris/src -I/usr/lib/imgui -I/usr/lib/imgui/misc/cpp -I/usr/lib/rlImGui -std=gnu++23 -o CMakeFiles/tetris.dir/usr/lib/rlImGui/rlImGui.cpp.o -c /usr/lib/rlImGui/rlImGui.cpp",
+  "file": "/usr/lib/rlImGui/rlImGui.cpp",
+  "output": "CMakeFiles/tetris.dir/usr/lib/rlImGui/rlImGui.cpp.o"
+}
+]
